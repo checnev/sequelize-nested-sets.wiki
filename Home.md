@@ -66,17 +66,17 @@ if record is new creates it</p>
 
 <a name="roots"></a>
 
-## Model.roots() ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
+## static Model.roots() ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
 Get the root nodes
 
 <a name="allLeaves"></a>
 
-## Model.leaves() ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
+## static Model.leaves() ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
 Get the leaf nodes
  
 <a name="getTree"></a>
 
-## Model.getTree([depth], [tree]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
+## static Model.getTree([depth], [tree]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
 Get tree nodes
 
 | Param | Type | Default | Description |
@@ -230,7 +230,7 @@ if record is new creates it
 
 <a name="isEqual"></a>
 
-## isEqual(node) ⇒ <code>boolean</code>
+## record.isEqual(node) ⇒ <code>boolean</code>
 Test if node is equal target node
 
 | Param | Type | Description |
