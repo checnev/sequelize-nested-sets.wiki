@@ -1,13 +1,13 @@
 ## Functions
 
 <dl>
-<dt><a href="#roots">Model.roots()</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
+<dt><a href="#roots">Model.roots([options])</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
 <dd><p>Get the root nodes</p>
 </dd>
-<dt><a href="#allLeaves">Model.leaves()</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
+<dt><a href="#allLeaves">Model.leaves([options])</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
 <dd><p>Get the leaf nodes</p>
 </dd>
-<dt><a href="#getTree">Model.getTree([depth], [tree])</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
+<dt><a href="#getTree">Model.getTree([depth], [tree], [options])</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
 <dd><p>Get tree nodes</p>
 </dd>
 <dt><a href="#isRoot">record.isRoot()</a> ⇒ <code>boolean</code></dt>
@@ -28,10 +28,10 @@
 <dt><a href="#leaves">record.leaves()</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
 <dd><p>Get child leaf nodes</p>
 </dd>
-<dt><a href="#children">record.children([depth])</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
+<dt><a href="#children">record.children([depth], [options])</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
 <dd><p>Get children nodes</p>
 </dd>
-<dt><a href="#parents">record.parents([depth])</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
+<dt><a href="#parents">record.parents([depth], [options])</a> ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code></dt>
 <dd><p>Get parent nodes</p>
 </dd>
 <dt><a href="#prev">record.prev()</a> ⇒ <code>Promise.&lt;Model&gt;</code></dt>
@@ -66,23 +66,32 @@ if record is new creates it</p>
 
 <a name="roots"></a>
 
-## static Model.roots() ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
+## static Model.roots([options]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
 Get the root nodes
+
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| [options] | <code>object</code> | <code>{}</code> | Sequelize query options |
 
 <a name="allLeaves"></a>
 
-## static Model.leaves() ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
+## static Model.leaves([options]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
 Get the leaf nodes
+
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| [options] | <code>object</code> | <code>{}</code> | Sequelize query options |
  
 <a name="getTree"></a>
 
-## static Model.getTree([depth], [tree]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
+## static Model.getTree([depth], [tree], [options]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
 Get tree nodes
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | [depth] | <code>int</code> | <code>null</code> | Depth leave blank to get the whole tree |
 | [tree] | <code>int</code> | <code>null</code> | Tree id |
+| [options] | <code>object</code> | <code>{}</code> | Sequelize query options |
 
 <a name="isRoot"></a>
 
@@ -121,28 +130,34 @@ Test if node is parent of target node
 
 <a name="leaves"></a>
 
-## record.leaves() ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
+## record.leaves([options]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
 Get child leaf nodes
+
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| [options] | <code>object</code> | <code>{}</code> | Sequelize query options |
 
 <a name="children"></a>
 
-## record.children([depth]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
+## record.children([depth], [options]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
 Get children nodes
 
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | [depth] | <code>int</code> | <code>null</code> | Depth leave blank to get the whole tree |
+| [options] | <code>object</code> | <code>{}</code> | Sequelize query options |
 
 <a name="parents"></a>
 
-## record.parents([depth]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
+## record.parents([depth], [options]) ⇒ <code>Promise.&lt;Array.&lt;Model&gt;&gt;</code>
 Get parent nodes
 
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | [depth] | <code>int</code> | <code>null</code> | Depth leave blank to get all the parents |
+| [options] | <code>object</code> | <code>{}</code> | Sequelize query options |
 
 <a name="prev"></a>
 
